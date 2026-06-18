@@ -32,6 +32,7 @@ test('CT10 Validação de Estado Vazio: Deve exibir feedback adequado quando a g
     throw new Error('O sistema não exibiu a mensagem de feedback de estado vazio para o usuário.');
   }
 
+  
   // 5. Validação complementar dos contadores (Só rodaria se o try passasse)
   await expect(page.locator('text="Total de Lançamentos"').locator('..').locator('span').nth(1)).hasText('0');
   await expect(page.locator('text="Pagas"').locator('..').locator('span').nth(1)).hasText('0');
